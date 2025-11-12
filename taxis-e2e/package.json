@@ -1,0 +1,45 @@
+{
+  "name": "asistencia-taxis-playwright",
+  "version": "1.0.0",
+  "description": "Framework de automatización e2e para la aplicación de Asistencia de Taxis usando Cucumber + Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --config cucumber.config.js",
+    "test:smoke": "cucumber-js --config cucumber.config.js --tags @smoke",
+    "test:regression": "cucumber-js --config cucumber.config.js --tags @regression",
+    "test:dry-run": "cucumber-js --config cucumber.config.js --dry-run",
+    "test:env": "cucumber-js --config cucumber.config.js --env",
+    "test:local": "cross-env ENV=local cucumber-js --config cucumber.config.js",
+    "test:test": "cross-env ENV=test cucumber-js --config cucumber.config.js",
+    "test:staging": "cross-env ENV=test cucumber-js --config cucumber.config.js",
+    "test:headless": "cross-env HEADLESS=true cucumber-js --config cucumber.config.js",
+    "test:chrome": "cross-env BROWSER=chromium cucumber-js --config cucumber.config.js",
+    "test:firefox": "cross-env BROWSER=firefox cucumber-js --config cucumber.config.js",
+    "test:webkit": "cross-env BROWSER=webkit cucumber-js --config cucumber.config.js",
+    "test:feature:auth": "cucumber-js --config cucumber.config.js src/features/autenticacion-usuario.feature",
+    "test:feature:accesos": "cucumber-js --config cucumber.config.js src/features/accesos-directos.feature",
+    "report": "node src/support/reportGenerator.js",
+    "report:generate": "cucumber-html-reporter",
+    "report:open": "npx http-server reports/html -p 8080 -o",
+    "clean": "node clean.js"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "e2e",
+    "testing",
+    "automation",
+    "bdd"
+  ],
+  "author": "TIREA",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "cucumber-html-reporter": "^7.1.1",
+    "http-server": "^14.1.1"
+  }
+}

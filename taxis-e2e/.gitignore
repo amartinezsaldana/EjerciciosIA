@@ -1,0 +1,62 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de ambiente - CRÍTICO para seguridad
+.env
+.env.local
+.env.test
+.env.production
+
+# Reportes y resultados de pruebas
+reports/
+test-results/
+playwright-report/
+screenshots/
+videos/
+traces/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Archivos de configuración locales
+config.local.js
+settings.local.json
+
+# Archivos de base de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificados y claves
+*.pem
+*.key
+*.crt
+*.cert
+
+# Backups
+*.backup
+*.bak
+
+# Playwright específico
+/playwright/.cache/
